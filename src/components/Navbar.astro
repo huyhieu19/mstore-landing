@@ -1,0 +1,108 @@
+---
+import { navLinks, PORTFOLIO_URL } from '../data/mstore';
+const base = import.meta.env.BASE_URL;
+---
+
+<header class="sticky top-0 z-50 border-b border-slate-800/70 bg-slate-950/75 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <!-- Brand -->
+    <a href="#top" class="flex items-center gap-3 group">
+      <div class="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-emerald-500/40 bg-emerald-500/10 shadow-lg shadow-emerald-500/10 transition-transform group-hover:scale-105">
+        <img src={`${base}logo192.png`} alt="MStore Logo" class="h-7 w-7 object-contain" />
+      </div>
+      <div class="leading-tight">
+        <span class="block text-base font-extrabold tracking-tight text-white">
+          M<span class="text-emerald-400">Store</span>
+        </span>
+        <span class="block text-[11px] font-medium text-slate-400">Retail &amp; Grocery POS</span>
+      </div>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Điều hướng chính">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800/70 hover:text-emerald-300"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-2.5">
+      <a
+        href={PORTFOLIO_URL}
+        target="_blank"
+        rel="noreferrer"
+        class="btn-secondary hidden items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:inline-flex"
+      >
+        <svg class="h-3.5 w-3.5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        Portfolio
+      </a>
+      <a
+        href="#tinh-nang"
+        class="btn-primary inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs sm:text-sm"
+      >
+        Khám phá ngay
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </svg>
+      </a>
+      <!-- Mobile menu button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Mở menu điều hướng"
+        aria-expanded="false"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700/80 bg-slate-900/70 text-slate-200 lg:hidden"
+      >
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden border-t border-slate-800/80 bg-slate-950/95 px-4 pb-4 pt-2 lg:hidden">
+    <div class="flex flex-col gap-1">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-200 transition-colors hover:bg-slate-800 hover:text-emerald-300"
+        >
+          {link.label}
+        </a>
+      ))}
+      <a
+        href={PORTFOLIO_URL}
+        target="_blank"
+        rel="noreferrer"
+        class="mt-2 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-700 px-3 py-2.5 text-sm font-semibold text-emerald-300"
+      >
+        ← Quay lại Portfolio
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  if (btn && menu) {
+    btn.addEventListener('click', () => {
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    menu.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+</script>

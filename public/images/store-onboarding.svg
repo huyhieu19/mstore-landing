@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="100%" height="100%" style="background:#0f172a; font-family:system-ui, -apple-system, sans-serif;">
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Header Bar -->
+  <rect x="30" y="25" width="840" height="60" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="65" cy="55" r="16" fill="url(#primaryGrad)"/>
+  <text x="65" y="60" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">M</text>
+  <text x="95" y="60" fill="#f8fafc" font-size="16" font-weight="bold">MStore Cloud</text>
+
+  <!-- Store/Branch Selector Pill -->
+  <rect x="230" y="37" width="280" height="36" rx="18" fill="#334155" stroke="#475569" stroke-width="1"/>
+  <circle cx="250" cy="55" r="6" fill="#10b981"/>
+  <text x="265" y="60" fill="#f8fafc" font-size="13" font-weight="500">MStore Q1 (Trụ sở chính)</text>
+  <text x="430" y="60" fill="#94a3b8" font-size="11">▼</text>
+  <rect x="445" y="42" width="55" height="26" rx="6" fill="#1e293b"/>
+  <text x="472" y="59" fill="#38bdf8" font-size="11" font-weight="600" text-anchor="middle">Kho A</text>
+
+  <!-- User Profile Badge -->
+  <rect x="710" y="37" width="145" height="36" rx="18" fill="#334155"/>
+  <circle cx="730" cy="55" r="12" fill="#6366f1"/>
+  <text x="730" y="59" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">AD</text>
+  <text x="752" y="59" fill="#f8fafc" font-size="12" font-weight="500">Admin Owner</text>
+
+  <!-- Main Card Container: Onboarding / Store Setup -->
+  <rect x="30" y="105" width="840" height="385" rx="14" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <!-- Left Column: Step Guide -->
+  <rect x="55" y="130" width="240" height="335" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="75" y="165" fill="#38bdf8" font-size="14" font-weight="bold">Quy trình Onboarding</text>
+
+  <!-- Step 1 (Completed) -->
+  <circle cx="85" cy="205" r="12" fill="#10b981"/>
+  <text x="85" y="210" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">✓</text>
+  <text x="110" y="205" fill="#f8fafc" font-size="13" font-weight="600">1. Tạo Cửa hàng</text>
+  <text x="110" y="222" fill="#64748b" font-size="11">Thiết lập thương hiệu &amp; MST</text>
+
+  <line x1="85" y1="222" x2="85" y2="250" stroke="#10b981" stroke-width="2"/>
+
+  <!-- Step 2 (Active) -->
+  <circle cx="85" cy="265" r="12" fill="#3b82f6"/>
+  <text x="85" y="270" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">2</text>
+  <text x="110" y="265" fill="#60a5fa" font-size="13" font-weight="600">2. Mở Chi nhánh</text>
+  <text x="110" y="282" fill="#94a3b8" font-size="11">Khai báo điểm bán vật lý</text>
+
+  <line x1="85" y1="282" x2="85" y2="310" stroke="#475569" stroke-width="2"/>
+
+  <!-- Step 3 (Pending) -->
+  <circle cx="85" cy="325" r="12" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <text x="85" y="330" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">3</text>
+  <text x="110" y="325" fill="#94a3b8" font-size="13" font-weight="600">3. Mời Nhân sự</text>
+  <text x="110" y="342" fill="#64748b" font-size="11">Phân quyền Thu ngân/Kho</text>
+
+  <line x1="85" y1="342" x2="85" y2="370" stroke="#475569" stroke-width="2"/>
+
+  <!-- Step 4 (Pending) -->
+  <circle cx="85" cy="385" r="12" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+  <text x="85" y="390" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">4</text>
+  <text x="110" y="385" fill="#94a3b8" font-size="13" font-weight="600">4. Bán Hàng POS</text>
+  <text x="110" y="402" fill="#64748b" font-size="11">Mở ca làm việc đầu tiên</text>
+
+  <!-- Right Form Container: Branch Creation -->
+  <rect x="320" y="130" width="525" height="335" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="345" y="165" fill="#f8fafc" font-size="16" font-weight="bold">Khai Báo Chi Nhánh Mới</text>
+  <text x="345" y="185" fill="#94a3b8" font-size="12">Mỗi chi nhánh sẽ tương ứng với một điểm bán lẻ hoặc kho xuất hàng độc lập.</text>
+
+  <!-- Form Field: Mã & Tên Chi Nhánh -->
+  <text x="345" y="220" fill="#cbd5e1" font-size="12" font-weight="500">Mã chi nhánh *</text>
+  <rect x="345" y="230" width="240" height="38" rx="6" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="360" y="254" fill="#f8fafc" font-size="13">CN-Q1-HCM</text>
+
+  <text x="605" y="220" fill="#cbd5e1" font-size="12" font-weight="500">Tên chi nhánh *</text>
+  <rect x="605" y="230" width="220" height="38" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="620" y="254" fill="#f8fafc" font-size="13">Chi nhánh Quận 1</text>
+
+  <!-- Form Field: Địa chỉ & Số điện thoại -->
+  <text x="345" y="295" fill="#cbd5e1" font-size="12" font-weight="500">Địa chỉ hoạt động</text>
+  <rect x="345" y="305" width="240" height="38" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="360" y="329" fill="#94a3b8" font-size="13">123 Nguyễn Huệ, P. Bến Nghé</text>
+
+  <text x="605" y="295" fill="#cbd5e1" font-size="12" font-weight="500">Hotline chi nhánh</text>
+  <rect x="605" y="305" width="220" height="38" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="620" y="329" fill="#94a3b8" font-size="13">028.3822.9999</text>
+
+  <!-- Form Field: Giờ làm việc -->
+  <text x="345" y="370" fill="#cbd5e1" font-size="12" font-weight="500">Khung giờ mở cửa</text>
+  <rect x="345" y="380" width="115" height="34" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="360" y="402" fill="#f8fafc" font-size="12">08:00 AM</text>
+  <text x="470" y="402" fill="#64748b" font-size="12">đến</text>
+  <rect x="495" y="380" width="115" height="34" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="510" y="402" fill="#f8fafc" font-size="12">22:00 PM</text>
+
+  <!-- Action Button -->
+  <rect x="685" y="380" width="140" height="36" rx="8" fill="url(#primaryGrad)" filter="url(#shadow)"/>
+  <text x="755" y="403" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">Lưu &amp; Tiếp Tục →</text>
+</svg>

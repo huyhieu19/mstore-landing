@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", "Inter", system-ui, -apple-system, sans-serif;
+  --color-emerald-glow: #10b981;
+  --color-emerald-deep: #059669;
+  --color-sky-accent: #3b82f6;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-page: #020617;
+  --bg-surface: #0b1220;
+  --bg-card: rgba(15, 23, 42, 0.72);
+  --bg-card-hover: rgba(15, 23, 42, 0.92);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(16, 185, 129, 0.38);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --brand-500: #10b981;
+  --brand-400: #34d399;
+  --brand-600: #059669;
+  --accent-blue: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(16, 185, 129, 0.16), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 90% 15%, rgba(59, 130, 246, 0.12), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 10% 45%, rgba(16, 185, 129, 0.08), transparent 55%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Subtle grid background overlay */
+.bg-grid {
+  background-size: 44px 44px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+}
+
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  background: var(--bg-card-hover);
+  border-color: rgba(16, 185, 129, 0.32);
+  box-shadow: 0 20px 45px -20px rgba(16, 185, 129, 0.22);
+}
+
+.gradient-text {
+  background: linear-gradient(110deg, #34d399 0%, #10b981 35%, #60a5fa 85%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #022c22;
+  font-weight: 700;
+  box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.65);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 14px 36px -8px rgba(16, 185, 129, 0.78);
+}
+
+.btn-secondary {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  color: #f8fafc;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(52, 211, 153, 0.5);
+  background: rgba(30, 41, 59, 0.85);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 6.5s ease-in-out 1.2s infinite;
+}
+
+/* Product tour tab active styling */
+.tour-tab[aria-selected="true"] {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(59, 130, 246, 0.14));
+  border-color: rgba(16, 185, 129, 0.55);
+  color: #f8fafc;
+  box-shadow: 0 8px 28px -12px rgba(16, 185, 129, 0.45);
+}
+
+.tour-panel {
+  display: none;
+  animation: fadeSlideIn 0.35s ease;
+}
+
+.tour-panel.is-active {
+  display: grid;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Accordion smooth open */
+details[open] .faq-chevron {
+  transform: rotate(180deg);
+}

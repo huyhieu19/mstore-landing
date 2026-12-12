@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="100%" height="100%" style="background:#0f172a; font-family:system-ui, -apple-system, sans-serif;">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Header -->
+  <text x="30" y="45" fill="#f8fafc" font-size="20" font-weight="bold">Bảng Lương Tháng &amp; Chấm Công Nhân Sự</text>
+  <text x="30" y="68" fill="#94a3b8" font-size="13">Tự động tổng hợp dữ liệu chấm công, tính lương theo công thực tế, phụ cấp, OT và trích nộp bảo hiểm.</text>
+
+  <!-- Payroll Header Card -->
+  <rect x="30" y="95" width="860" height="90" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="50" y="130" fill="#f8fafc" font-size="17" font-weight="bold">Bảng lương: PAY-2026-10 (Tháng 10/2026)</text>
+  <text x="50" y="152" fill="#94a3b8" font-size="12">Kỳ tính lương: 01/10/2026 - 31/10/2026 (26 ngày công chuẩn) • Ngày chi trả: 05/11/2026</text>
+
+  <!-- Status Pill -->
+  <rect x="470" y="118" width="120" height="28" rx="14" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="530" y="136" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">✓ Đã phê duyệt</text>
+
+  <!-- Top Action Buttons -->
+  <rect x="610" y="116" width="130" height="34" rx="6" fill="#3b82f6"/>
+  <text x="675" y="137" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">🔒 Chốt Sổ Lương</text>
+
+  <rect x="750" y="116" width="125" height="34" rx="6" fill="#334155"/>
+  <text x="812" y="137" fill="#f8fafc" font-size="12" font-weight="600" text-anchor="middle">📄 Xuất Payslip</text>
+
+  <!-- Summary Stats Row -->
+  <g transform="translate(30, 205)">
+    <rect width="200" height="75" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" fill="#94a3b8" font-size="11" font-weight="500">TỔNG LƯƠNG GỘP (GROSS)</text>
+    <text x="15" y="55" fill="#f8fafc" font-size="18" font-weight="bold">145,200,000 đ</text>
+  </g>
+
+  <g transform="translate(250, 205)">
+    <rect width="200" height="75" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" fill="#94a3b8" font-size="11" font-weight="500">GIẢM TRỪ (BHXH, THUẾ)</text>
+    <text x="15" y="55" fill="#f87171" font-size="18" font-weight="bold">- 15,246,000 đ</text>
+  </g>
+
+  <g transform="translate(470, 205)">
+    <rect width="200" height="75" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+    <text x="15" y="28" fill="#10b981" font-size="11" font-weight="bold">THỰC CHI (NET PAY)</text>
+    <text x="15" y="55" fill="#34d399" font-size="20" font-weight="bold">129,954,000 đ</text>
+  </g>
+
+  <g transform="translate(690, 205)">
+    <rect width="200" height="75" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" fill="#94a3b8" font-size="11" font-weight="500">BH DOANH NGHIỆP TRẢ</text>
+    <text x="15" y="55" fill="#38bdf8" font-size="18" font-weight="bold">31,218,000 đ</text>
+  </g>
+
+  <!-- Employee Payroll Details Table Container -->
+  <rect x="30" y="300" width="860" height="210" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" filter="url(#shadow)"/>
+
+  <!-- Table Header -->
+  <rect x="45" y="315" width="830" height="30" rx="4" fill="#1e293b"/>
+  <text x="60" y="335" fill="#94a3b8" font-size="11" font-weight="bold">MÃ NV - HỌ TÊN</text>
+  <text x="230" y="335" fill="#94a3b8" font-size="11" font-weight="bold">LƯƠNG CƠ BẢN</text>
+  <text x="350" y="335" fill="#94a3b8" font-size="11" font-weight="bold">CÔNG / OT</text>
+  <text x="470" y="335" fill="#94a3b8" font-size="11" font-weight="bold">PHỤ CẤP / THƯỞNG</text>
+  <text x="620" y="335" fill="#94a3b8" font-size="11" font-weight="bold">BẢO HIỂM (10.5%)</text>
+  <text x="760" y="335" fill="#94a3b8" font-size="11" font-weight="bold">THỰC LĨNH (NET)</text>
+
+  <!-- Row 1 -->
+  <line x1="45" y1="390" x2="875" y2="390" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="372" fill="#38bdf8" font-size="12" font-weight="bold">NV-001</text>
+  <text x="120" y="372" fill="#f8fafc" font-size="12">Trần Lan Anh (Thu ngân)</text>
+  <text x="230" y="372" fill="#f8fafc" font-size="12">9,000,000 đ</text>
+  <text x="350" y="372" fill="#10b981" font-size="12">26 / 26 công (4h OT)</text>
+  <text x="470" y="372" fill="#f8fafc" font-size="12">+ 1,200,000 đ</text>
+  <text x="620" y="372" fill="#f87171" font-size="12">- 945,000 đ</text>
+  <text x="760" y="372" fill="#34d399" font-size="13" font-weight="bold">9,655,000 đ</text>
+
+  <!-- Row 2 -->
+  <line x1="45" y1="445" x2="875" y2="445" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="427" fill="#38bdf8" font-size="12" font-weight="bold">NV-002</text>
+  <text x="120" y="427" fill="#f8fafc" font-size="12">Lê Quốc Tuấn (Thủ kho)</text>
+  <text x="230" y="427" fill="#f8fafc" font-size="12">11,000,000 đ</text>
+  <text x="350" y="427" fill="#10b981" font-size="12">25 / 26 công (8h OT)</text>
+  <text x="470" y="427" fill="#f8fafc" font-size="12">+ 1,800,000 đ</text>
+  <text x="620" y="427" fill="#f87171" font-size="12">- 1,155,000 đ</text>
+  <text x="760" y="427" fill="#34d399" font-size="13" font-weight="bold">11,845,000 đ</text>
+
+  <!-- Row 3 -->
+  <text x="60" y="482" fill="#38bdf8" font-size="12" font-weight="bold">NV-003</text>
+  <text x="120" y="482" fill="#f8fafc" font-size="12">Phạm Thị Mai (Bán hàng)</text>
+  <text x="230" y="482" fill="#f8fafc" font-size="12">8,500,000 đ</text>
+  <text x="350" y="482" fill="#10b981" font-size="12">26 / 26 công (0h OT)</text>
+  <text x="470" y="482" fill="#f8fafc" font-size="12">+ 800,000 đ</text>
+  <text x="620" y="482" fill="#f87171" font-size="12">- 892,500 đ</text>
+  <text x="760" y="482" fill="#34d399" font-size="13" font-weight="bold">8,407,500 đ</text>
+</svg>
