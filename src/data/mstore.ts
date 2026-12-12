@@ -1,4 +1,4 @@
-export const PORTFOLIO_URL = 'https://huyhieu19.github.io/Portfolio/';
+export const PORTFOLIO_URL = 'https://huyhieu19.github.io/portfolio/';
 export const GITHUB_PROFILE_URL = 'https://github.com/huyhieu19';
 
 export const navLinks = [
